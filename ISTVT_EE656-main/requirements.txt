@@ -1,0 +1,15 @@
+# installation important instructions
+# pip install timm opencv-python-headless matplotlib
+# pip install facenet-pytorch --no-deps     
+
+# version traps:
+#  facenet-pytorch: ALWAYS install with --no-deps.
+#  numpy 2.x: if preprocessing throws a numpy error, run `pip install "numpy<2"`
+#     then restart the runtime
+#  timm: any recent version works
+timm
+facenet-pytorch 
+opencv-python-headless
+numpy<2                 
+matplotlib
+scikit-learn           
